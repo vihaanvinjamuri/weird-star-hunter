@@ -10,7 +10,7 @@ The 60 highest-ranked clean stars were checked against SIMBAD, VSX, the TESS pla
 
 ## The candidate
 
-TIC 359791122 is an eclipsing binary with an orbital period of 0.36308095 +/- 0.00000011 days (8.71 hours). Its eclipses come back unchanged in Sectors 91 and 92, and its image centroid does not move during eclipse. It was not found in VSX, the Gaia DR3 variability tables, ZTF, ATLAS, ASAS-SN, the TESS Eclipsing Binary catalog, SIMBAD or an ADS full-text search.
+TIC 359791122 is an eclipsing binary with an orbital period of 0.36308095 +/- 0.00000011 days (8.71 hours). Its eclipses come back unchanged in Sectors 91 and 92, and its image centroid does not move measurably during eclipse (shift 0.16 millipixels, within the scatter measured at 1,000 fake periods). It was not found in VSX, the Gaia DR3 variability tables, ZTF, ATLAS, ASAS-SN, the TESS Eclipsing Binary catalog, SIMBAD or an ADS full-text search.
 
 This is a statement about the sources searched, not proof that nobody has noticed the star. Six of the catalogs in the sweep could not be checked properly, and survey catalogs are incomplete.
 
@@ -52,14 +52,18 @@ One-time setup, in Terminal from this folder:
 
        python3 step8_submission_figures.py --tic 359791122 --ra 270.70257 --dec -13.88538 --tmag 10.326
 
+9. Test how well the eclipse centroid shift is measured, using 1,000 fake periods
+
+       python3 step9_centroid_null.py
+
 ## What is in this repository
 
-- `step1_download.py` to `step8_submission_figures.py`: the pipeline
+- `step1_download.py` to `step9_centroid_null.py`: the pipeline
 - `tests/make_synthetic.py`: builds fake light curves with 10 planted oddities among 700 normal stars. All 10 landed in the top 25 of 710. This only shows the code works, not that it finds new stars.
 - `output/ranked.csv`: all 1,003 stars ranked by anomaly score
 - `output/crossmatch.csv`: catalog status of the top stars
 - `output/plots/`: light-curve plots of the top candidates
-- `followup/`: results for TIC 359791122, including the ephemeris, catalog sweep and multi-sector timings
+- `followup/`: results for TIC 359791122, including the ephemeris, catalog sweep, multi-sector timings and the centroid test
 - `followup/submission/`: the photometry table (BJD(TDB) and TESS-band magnitude) and the figures prepared for VSX
 
 The raw TESS light curves are public at MAST and are not stored here. Step 1 downloads them.
