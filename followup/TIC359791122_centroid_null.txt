@@ -1,0 +1,12 @@
+Real shift at the eclipse phase: column -0.110, row +0.113, total 0.158 millipixels
+Formal error used so far: about 0.08 millipixels per axis
+Fake periods used: 1000 (0.30 to 0.45 d, random phase, true period excluded)
+Scatter (standard deviation) of fake shifts: column 0.137, row 0.105 millipixels
+Total shift of fake periods: median 0.135, 95th percentile 0.317, 99th percentile 0.377 millipixels
+Fraction of fake periods with a total shift >= the real one: 0.409
+
+Detection limit L (99th percentile) = 0.38 millipixels
+  95% limit: contaminating source within 0.023 pixels = 0.48 arcsec of the target
+  99% limit: contaminating source within 0.027 pixels = 0.57 arcsec of the target
+Neighbor at 2.6 arcsec would shift by 1.73 millipixels; fraction of fake periods that reach this: 0.000
+Source at 10 arcsec would shift by 6.67 millipixels; fraction of fake periods that reach this: 0.000
