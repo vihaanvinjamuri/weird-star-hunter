@@ -72,7 +72,7 @@ The raw TESS light curves are public at MAST and are not stored here. Step 1 dow
 
 - Most top-ranked stars in real data are known variables. That is expected, and it is why the cross-match step exists.
 - "Not found" means not found in the sources searched.
-- The eclipse type (probably a contact binary) is tentative. I have no spectra.
+- The binary appears detached, not a contact system, but this classification is tentative. I have no spectra.
 
 ## Credits
 
